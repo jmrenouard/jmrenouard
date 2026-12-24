@@ -219,6 +219,57 @@ class TestProfileReadme(unittest.TestCase):
             self.assertIsNone(_SECRET_RE.search(content), f"Potential secret leak in {path.name}")
             self.assertIsNone(_LOCAL_PATH_RE.search(content), f"Local path leak in {path.name}")
 
+    def test_required_websites_portals_and_current_versions(self) -> None:
+        text = README.read_text("utf-8")
+
+        required_websites = (
+            "https://www.jmrenouard.fr/",
+            "https://www.lightpath.fr/",
+            "https://www.lightpath.fr/en/open-source",
+        )
+        for url in required_websites:
+            self.assertIn(url, text, f"Missing canonical website link: {url}")
+
+        portal_subdomains = (
+            "mysqltuner",
+            "microllm",
+            "cis-benchmarks",
+            "postgresql-cluster",
+            "filecleaner",
+            "asd-stf100",
+            "lsm",
+            "api-executor",
+            "multi-db-docker-env",
+            "dbscripts",
+            "test-db",
+        )
+        for sub in portal_subdomains:
+            portal_url = f"https://{sub}.lightpath.fr/"
+            self.assertIn(portal_url, text, f"Missing documentation portal link: {portal_url}")
+
+        current_versions = (
+            "v2.9.5",
+            "v0.5.0",
+            "v2.11.0",
+            "v2.1.0",
+            "v1.0.1",
+            "v2.6.4",
+            "v1.12.0",
+            "v1.4.1",
+        )
+        for version in current_versions:
+            self.assertIn(version, text, f"Missing current release version: {version}")
+
+        stale_markers = (
+            "v2.9.4",
+            "v0.4.1",
+            "v2.10.0",
+            "ASD-STF100 v1.0.0",
+            "hub.docker.com/r/jmrenouard/microllm",
+        )
+        for marker in stale_markers:
+            self.assertNotIn(marker, text, f"Stale or broken marker remains in README.md: {marker}")
+
 
 if __name__ == "__main__":
     unittest.main()
