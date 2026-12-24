@@ -52,15 +52,17 @@ flowchart LR
 
 | Metric | Measurement | Impact & Context |
 | :--- | :---: | :--- |
-| **Field Experience** | `20+ Years` | Deep Linux internals, database engine optimization, and distributed data systems |
+| **Field Experience** | `20+ Years` | Deep Linux internals, database engine optimization, and distributed data systems (`150+` critical systems secured via LightPath since 2012) |
 | **Global Servers Audited** | `10,000,000+` | Production database instances evaluated worldwide via MySQLTuner algorithms |
 | **MySQLTuner Contributions** | `1,753+ Commits` | Primary maintainer and #1 active contributor worldwide to [major/MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) (`9,482` ⭐, `v2.9.5`, `1,117` indicators) |
-| **Open Source Footprint** | `46 Public Repos • 11 Docs Portals` | Versioned Diátaxis MkDocs portals on `*.lightpath.fr`, `8` Docker Hub images, `2` PyPI packages, `6` Hugging Face ONNX INT8 models |
-| **Banking & Cloud Scale** | `600+ DBs • 45 TB` | 23 Cassandra clusters, 600 MongoDB databases, and 120+ AWS RDS instances governed simultaneously |
+| **Open Source Footprint** | `46 Public Repos • 11 Docs Portals` | `20,000+` Docker Hub pulls (`8` images), `2` PyPI packages, `6` Hugging Face ONNX INT8 models, and `5,800+` commits / `2,180+` PRs in the last 12 months |
+| **Enterprise & Cloud Scale** | `150+ Systems • 250+ TB` | `600` MongoDB DBs & `23` Cassandra clusters (`45 TB`, BNP Paribas), `250 TB` MariaDB Galera (RENATER), `120` AWS RDS & `7` Cassandra clusters (`12 TB`, EDF), `110+` PostgreSQL servers (`35 TB`, GALEC) |
 | **System-1 AI Latency** | `0.013 ms p50 (CPU)` | `MicroLLM v0.5.0`: `microllm-guard` (`0.280–0.367 ms` p50, `84.1%` LLM cost cut), `12/12` suites (`131,487` decisions), `114,018` public rows, `0%` GPU/NPU, `0.00 USD` API cost |
-| **Security Compliance** | `18 Benchmarks • 887 Controls` | `cis_benchmarks_tools v2.11.0`: Pure Python stdlib across 15 DBMS + 3 RHEL/STIG baselines, native PSL MCP server & 6 Agent Skills |
-| **PostgreSQL Multi-Master** | `18 Topologies • 628 Rows` | Empirical `pgbench`/`sysbench`/`tc netem` matrix & 13 Docker labs in `ClusterPostgreSQL-Series v1.0.0` + `32` active topologies in `multi-db-docker-env v2.6.4` |
-| **Rust Systems & Standards** | `94.01% Cov • 53 Rules` | `FileCleaner v1.0.1` (`135` tests, `11,473` lines, S3 SigV4) & `ASD-STF100 v1.0.1` (`1,293`-entry dictionary) |
+| **Security Compliance** | `18 Benchmarks • 887 Controls` | `cis_benchmarks_tools v2.11.0`: Pure Python stdlib across `15` DBMS + `3` RHEL/STIG baselines (`367+` tests), native PSL MCP server & `6` Agent Skills |
+| **Zero-Trust MCP & Automation** | `307 Plugins • 552 Tests` | `api_executor v2.1.0`: Go `1.24+` HTTPS/TLS 1.3 bastion (`24` native + `1` declarative + `282` YAML plugins, `88/88` E2E + `464` unit/integration tests, SHA-256 audit chain) |
+| **PostgreSQL Multi-Master & Labs** | `18 Topologies • 628 Rows` | `ClusterPostgreSQL-Series v1.0.0` (`13` Docker labs) + `multi-db-docker-env v2.6.4` (`32` active topologies) + `test_db v1.12.0` (`300k` employees & Sirene PG 18 3NF ETL) |
+| **Open-Source LMS & Training** | `1,494 Tests • 0 Runtime Deps` | `lightpath-training-portal v2.1.0`: PHP `8.3` Qualiopi & SCORM 1.2 LMS with per-learner Docker PG 18 labs (`745` unit + `344` adversarial + `405` HTTP tests) |
+| **Rust Systems & Standards** | `94.01% Cov • 53 Rules` | `FileCleaner v1.0.1` (`135` tests, `11,473` lines, S3 SigV4) & `ASD-STF100 v1.0.1` (`1,293`-entry controlled French dictionary) |
 
 ---
 
