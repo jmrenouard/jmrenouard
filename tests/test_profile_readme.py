@@ -260,11 +260,22 @@ class TestProfileReadme(unittest.TestCase):
         for version in current_versions:
             self.assertIn(version, text, f"Missing current release version: {version}")
 
+        required_metrics = (
+            "150+ Systems • 250+ TB",
+            "20,000+",
+            "5,800+",
+            "307 Plugins • 552 Tests",
+            "1,494 Tests • 0 Runtime Deps",
+        )
+        for metric in required_metrics:
+            self.assertIn(metric, text, f"Missing updated engineering metric: {metric}")
+
         stale_markers = (
             "v2.9.4",
             "v0.4.1",
             "v2.10.0",
             "ASD-STF100 v1.0.0",
+            "600+ DBs • 45 TB",
             "hub.docker.com/r/jmrenouard/microllm",
         )
         for marker in stale_markers:
